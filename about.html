@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | Valida Abilova</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/theme.js"></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                vali<span>.dev</span> ✿
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn"
+                        aria-label="Switch color theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <button id="menuToggle" class="icon-btn menu-toggle"
+                        aria-label="Toggle navigation"
+                        aria-controls="navLinks"
+                        aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Heading -->
+        <section class="page-heading container">
+            <p class="eyebrow">GET TO KNOW ME ✧</p>
+
+            <h1>A little <span class="gradient-text">about me.</span></h1>
+
+            <p>
+                The person behind the code, creativity and curiosity.
+            </p>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section container">
+
+            <div class="about-visual reveal">
+
+                <div class="about-photo">
+                    <img src="assets/images/profile.webp"
+                         alt="Valida Abilova">
+
+                    <span class="about-star" aria-hidden="true">✦</span>
+                </div>
+
+                <div class="location-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Based in Baku, Azerbaijan</span>
+                </div>
+
+            </div>
+
+            <div class="about-content reveal">
+
+                <span class="section-tag">MY STORY ♡</span>
+
+                <h2>
+                    Hi there, I'm
+                    <span class="gradient-text">Valida!</span>
+                </h2>
+
+                <p>
+                    I'm a Software Developer with a Bachelor's degree
+                    in Computer Science from Baku Engineering University.
+                    I enjoy combining creativity, logical thinking and
+                    technology to build meaningful digital experiences.
+                </p>
+
+                <p>
+                    My journey in software development began with
+                    frontend technologies, where I developed a passion
+                    for creating responsive and user-friendly interfaces.
+                    I later gained practical experience in enterprise
+                    software development through my SAP ABAP internship
+                    at Araz Supermarket.
+                </p>
+
+                <p>
+                    Currently, I'm expanding my backend development
+                    skills with C# and .NET at Code Academy, where I
+                    was awarded a 100% state scholarship by IDDA.
+                </p>
+
+                <p>
+                    I'm always curious about new technologies and
+                    excited to grow as a developer through continuous
+                    learning, collaboration and real-world projects.
+                </p>
+
+                <a href="assets/cv/Valida-Abilova.pdf"
+                   class="btn btn-primary" download>
+                    <i class="fa-solid fa-download"></i>
+                    Download My CV
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Personal Qualities -->
+        <section class="qualities-section container">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT DEFINES ME</p>
+                <h2>More than just <span class="gradient-text">code.</span></h2>
+            </div>
+
+            <div class="qualities-grid">
+
+                <article class="quality-card reveal">
+                    <div class="quality-icon">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <h3>Creative Thinking</h3>
+                    <p>
+                        Finding thoughtful and creative solutions
+                        to technical challenges.
+                    </p>
+                </article>
+
+                <article class="quality-card reveal">
+                    <div class="quality-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3>Continuous Learning</h3>
+                    <p>
+                        Exploring new technologies and improving
+                        my skills every day.
+                    </p>
+                </article>
+
+                <article class="quality-card reveal">
+                    <div class="quality-icon">
+                        <i class="fa-solid fa-people-group"></i>
+                    </div>
+                    <h3>Team Collaboration</h3>
+                    <p>
+                        Building better solutions through
+                        communication and teamwork.
+                    </p>
+                </article>
+
+                <article class="quality-card reveal">
+                    <div class="quality-icon">
+                        <i class="fa-solid fa-puzzle-piece"></i>
+                    </div>
+                    <h3>Problem Solving</h3>
+                    <p>
+                        Breaking complex problems into
+                        simple and effective solutions.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Education -->
+        <section class="education-section container">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY LEARNING JOURNEY</p>
+                <h2>Education & <span class="gradient-text">Achievements.</span></h2>
+            </div>
+
+            <div class="education-timeline">
+
+                <!-- Code Academy -->
+                <article class="education-card reveal">
+
+                    <div class="education-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <div class="education-info">
+
+                        <span class="education-date">
+                            Oct 2026 – Jan 2027
+                        </span>
+
+                        <h3>Code Academy</h3>
+
+                        <h4>AI-Assisted Software Engineering</h4>
+
+                        <p>
+                            Backend Development with C#, .NET,
+                            databases and modern software engineering
+                            practices.
+                        </p>
+
+                        <span class="achievement-tag">
+                            <i class="fa-solid fa-award"></i>
+                            100% IDDA State Scholarship
+                        </span>
+
+                    </div>
+
+                </article>
+
+                <!-- University -->
+                <article class="education-card reveal">
+
+                    <div class="education-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="education-info">
+
+                        <span class="education-date">
+                            Sep 2022 – Jun 2026
+                        </span>
+
+                        <h3>Baku Engineering University</h3>
+
+                        <h4>Bachelor of Science in Computer Science</h4>
+
+                        <p>
+                            Academic foundation in computer science,
+                            programming and problem solving.
+                        </p>
+
+                        <span class="achievement-tag">
+                            <i class="fa-solid fa-star"></i>
+                            GPA: 83.27
+                        </span>
+
+                    </div>
+
+                </article>
+
+                <!-- Div Academy -->
+                <article class="education-card reveal">
+
+                    <div class="education-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+
+                    <div class="education-info">
+
+                        <span class="education-date">
+                            Nov 2024 – Aug 2025
+                        </span>
+
+                        <h3>Div Academy</h3>
+
+                        <h4>Frontend Development Diploma</h4>
+
+                        <p>
+                            Practical training in HTML, CSS,
+                            JavaScript, React and responsive
+                            web development.
+                        </p>
+
+                        <span class="achievement-tag">
+                            <i class="fa-solid fa-trophy"></i>
+                            Grade I — Highest Distinction
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Call To Action -->
+        <section class="container">
+
+            <div class="cta-section reveal">
+
+                <span class="cta-decoration" aria-hidden="true">✧</span>
+
+                <p class="eyebrow">LET'S CREATE SOMETHING</p>
+
+                <h2>Curious about my work?</h2>
+
+                <p>
+                    Explore my projects and discover what I've been building.
+                </p>
+
+                <a href="projects.html" class="btn btn-primary">
+                    View My Projects
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>
+            Designed & developed with
+            <span class="heart">♥</span>
+            by Valida Abilova
+        </p>
+        <p>© <span id="year">2026</span> All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

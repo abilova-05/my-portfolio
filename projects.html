@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Valida Abilova</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="js/theme.js"></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/projects.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                vali<span>.dev</span> ✿
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="themeToggle" class="icon-btn"
+                        aria-label="Switch color theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <button id="menuToggle" class="icon-btn menu-toggle"
+                        aria-label="Toggle navigation"
+                        aria-controls="navLinks"
+                        aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Heading -->
+
+        <section class="page-heading container">
+
+            <p class="eyebrow">MY CREATIVE SPACE ✧</p>
+
+            <h1>
+                Things I've <span class="gradient-text">Built.</span>
+            </h1>
+
+            <p>
+                A collection of projects where creativity meets technology.
+            </p>
+
+        </section>
+
+        <!-- Projects -->
+
+        <section class="projects-section container">
+
+            <!-- Filter Buttons -->
+
+            <div class="project-filters">
+
+                <button class="filter-btn active"
+                        data-filter="all" aria-pressed="true">
+                    <i class="fa-solid fa-border-all"></i>
+                    All Projects
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="frontend" aria-pressed="false">
+                    <i class="fa-solid fa-palette"></i>
+                    Frontend
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="backend" aria-pressed="false">
+                    <i class="fa-solid fa-server"></i>
+                    Backend
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="sap" aria-pressed="false">
+                    <i class="fa-solid fa-database"></i>
+                    SAP ABAP
+                </button>
+
+            </div>
+
+            <p class="project-count" id="projectCount" aria-live="polite">
+                Showing 4 projects
+            </p>
+
+            <div class="projects-grid">
+
+                <!-- Project 01: Coffeemania -->
+
+                <article class="project-card reveal"
+                         data-category="frontend">
+
+                    <div class="project-image coffee-project">
+
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-mug-hot"></i>
+                            <span>Coffeemania</span>
+                        </div>
+
+                        <img src="assets/images/projects/coffeemania.png"
+                             alt="Coffeemania website screenshot"
+                             loading="lazy">
+
+                        <span class="project-number">01</span>
+
+                        <span class="project-category">
+                            Frontend
+                        </span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-subtitle">
+                            E-COMMERCE WEBSITE
+                        </p>
+
+                        <h2>Coffeemania</h2>
+
+                        <p class="project-description">
+                            A responsive e-commerce web application
+                            designed for a coffee shop, featuring an
+                            interactive product catalog, shopping cart
+                            and dynamic menu filtering.
+                        </p>
+
+                        <div class="project-features">
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Responsive Design
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Shopping Cart
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Product Filtering
+                            </span>
+
+                        </div>
+
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Bootstrap</span>
+                            <span>Tailwind</span>
+                        </div>
+
+                        <div class="project-actions">
+
+                            <a href="https://github.com/abilova-05/Coffemania-frontend-final-project"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-primary">
+
+                                <i class="fa-brands fa-github"></i>
+                                View Code
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Project 02: Papa Johns -->
+
+                <article class="project-card reveal"
+                         data-category="frontend">
+
+                    <div class="project-image pizza-project">
+
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-pizza-slice"></i>
+                            <span>Papa John's</span>
+                        </div>
+
+                        <img src="assets/images/projects/papajohns.png"
+                             alt="Papa John's website screenshot"
+                             loading="lazy">
+
+                        <span class="project-number">02</span>
+
+                        <span class="project-category">
+                            Frontend
+                        </span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-subtitle">
+                            FOOD DELIVERY WEBSITE
+                        </p>
+
+                        <h2>Papa John's</h2>
+
+                        <p class="project-description">
+                            A responsive food delivery web application
+                            recreating core user workflows of the
+                            Papa John's platform, including a dynamic
+                            pizza builder and persistent shopping cart.
+                        </p>
+
+                        <div class="project-features">
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Pizza Builder
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Cart Persistence
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Interactive Menu
+                            </span>
+
+                        </div>
+
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Tailwind CSS</span>
+                            <span>Git</span>
+                        </div>
+
+                        <div class="project-actions">
+
+                            <a href="https://github.com/abilova-05/PapaJohns"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-primary">
+
+                                <i class="fa-brands fa-github"></i>
+                                View Code
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Project 03: Shop Management -->
+
+                <article class="project-card reveal"
+                         data-category="backend">
+
+                    <div class="project-image backend-project">
+
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-terminal"></i>
+                            <span>Shop Management</span>
+                        </div>
+
+                        <img src="assets/images/projects/shop-management.png"
+                             alt="Shop Management console application"
+                             loading="lazy">
+
+                        <span class="project-number">03</span>
+
+                        <span class="project-category">
+                            Backend
+                        </span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-subtitle">
+                            C# CONSOLE APPLICATION
+                        </p>
+
+                        <h2>Shop Management System</h2>
+
+                        <p class="project-description">
+                            A C# console-based inventory management
+                            application with 15 core operations,
+                            full CRUD functionality, product and
+                            category management, and custom
+                            exception handling.
+                        </p>
+
+                        <div class="project-features">
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                CRUD Operations
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Dynamic Filtering
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Exception Handling
+                            </span>
+
+                        </div>
+
+                        <div class="project-tags">
+                            <span>C#</span>
+                            <span>.NET</span>
+                            <span>OOP</span>
+                            <span>LINQ</span>
+                            <span>Collections</span>
+                            <span>Git</span>
+                        </div>
+
+                        <div class="project-actions">
+
+                            <a href="https://github.com/abilova-05/Shop-management-console-app"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-primary">
+
+                                <i class="fa-brands fa-github"></i>
+                                View Code
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Project 04: SAP ABAP -->
+
+                <article class="project-card reveal"
+                         data-category="sap">
+
+                    <div class="project-image sap-project">
+
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>Student Management</span>
+                        </div>
+
+                        <img src="assets/images/projects/sap-abap.png"
+                             alt="SAP ABAP student management system"
+                             loading="lazy">
+
+                        <span class="project-number">04</span>
+
+                        <span class="project-category">
+                            SAP ABAP
+                        </span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-subtitle">
+                            ENTERPRISE SOFTWARE
+                        </p>
+
+                        <h2>Student Course Management System</h2>
+
+                        <p class="project-description">
+                            An academic management system designed
+                            to streamline university operations,
+                            including student record tracking,
+                            course registration and academic scheduling.
+                        </p>
+
+                        <div class="project-features">
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Student Records
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Course Registration
+                            </span>
+
+                            <span>
+                                <i class="fa-solid fa-check"></i>
+                                Database Management
+                            </span>
+
+                        </div>
+
+                        <div class="project-tags">
+                            <span>SAP ABAP</span>
+                            <span>ABAP Dictionary</span>
+                            <span>Open SQL</span>
+                            <span>SAP GUI</span>
+                        </div>
+
+                        <div class="project-actions">
+
+                            <a href="https://github.com/abilova-05/Student-Course-Management-System-SAP-ABAP"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-primary">
+
+                                <i class="fa-brands fa-github"></i>
+                                View Code
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- More Projects -->
+
+        <section class="container">
+
+            <div class="cta-section reveal">
+
+                <span class="cta-decoration" aria-hidden="true">✧</span>
+
+                <p class="eyebrow">ALWAYS BUILDING SOMETHING</p>
+
+                <h2>There's more on my GitHub.</h2>
+
+                <p>
+                    Explore my repositories, experiments
+                    and ongoing learning projects.
+                </p>
+
+                <a href="https://github.com/abilova-05"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary">
+
+                    <i class="fa-brands fa-github"></i>
+                    Visit My GitHub
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>
+            Designed & developed with
+            <span class="heart">♥</span>
+            by Valida Abilova
+        </p>
+
+        <p>© <span id="year">2026</span> All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
